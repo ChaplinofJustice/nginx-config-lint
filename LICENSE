@@ -1,0 +1,89 @@
+nginx-config-lint
+Copyright (c) 2026 iyunwei.com (云为)
+
+nginx-config-lint — Revenue Threshold License (收入门槛许可证)
+
+This license governs your use of the accompanying software
+("nginx-config-lint" or the "Software"). By using, copying,
+modifying, distributing, or sublicensing the Software, you agree
+to the terms of this License. If you do not agree, do not use the
+Software.
+
+1. DEFINITIONS
+
+   1.1 "You" / "Your" means the individual or legal entity exercising
+       permissions granted by this License.
+
+   1.2 "Revenue" means the gross annual revenue (营业收入) of the
+       entity exercising permissions, calculated on a calendar-year
+       basis, in United States dollars (USD). For individuals, Revenue
+       means your personal gross annual income. Where an entity is
+       controlled by, controls, or is under common control with another
+       entity, the Revenue of the group shall be aggregated.
+
+   1.3 "Commercial Use" means any use that is primarily intended to
+       generate revenue, whether directly or indirectly, including
+       embedding the Software in a product or service offered to
+       third parties.
+
+2. GRANT OF RIGHTS — FREE TIER
+
+   Subject to the terms of this License, You may use, copy, modify,
+   merge, publish, distribute, sublicense, and/or sell copies of the
+   Software, and permit persons to whom the Software is furnished to
+   do so, FREE OF CHARGE, royalty-free, including for Commercial Use,
+   IF AND ONLY IF Your Revenue is below USD 10,000,000 (一千万美元)
+   per calendar year.
+
+3. RESTRICTION — PAID TIER
+
+   If Your Revenue equals or exceeds USD 10,000,000 in any calendar
+   year, or if You intend to use the Software in any manner that
+   exceeds the scope granted by Section 2, You must obtain prior
+   WRITTEN PERMISSION from the copyright holder (云为 / iyunwei.com)
+   before such use. Written permission may be granted subject to
+   terms such as, but not limited to, a paid license, revenue share,
+   or attribution requirements. Use of the Software without such
+   permission is a violation of this License.
+
+4. ATTRIBUTION
+
+   If You distribute the Software or a modified version, You must
+   retain this License and prominent notices of the copyright,
+   patent, trademark, and attribution notices from the Software,
+   and clearly document any modifications. Where the Software is
+   used as part of a larger work, attribution to the original
+   project (nginx-config-lint by iyunwei.com) is appreciated but
+   not mandatory for the Free Tier.
+
+5. RULE LOGIC REFERENCE
+
+   The detection logic of the alias traversal and add_header
+   inheritance rules is aligned with Gixy (https://github.com/yandex/gixy,
+   Apache License 2.0), which is acknowledged as the reference
+   implementation for those two rule families. No Gixy source code
+   is included in this Software.
+
+6. DISCLAIMER
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+   OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+   HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+
+   Your rights under Section 2 terminate automatically and permanently
+   if You breach this License. Upon termination, You must cease all
+   use and destroy all copies of the Software in Your possession.
+
+8. GOVERNING LAW
+
+   This License shall be governed by the laws of the People's
+   Republic of China, without regard to conflict-of-law provisions.
+
+Full bilingual text: see README.md.
