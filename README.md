@@ -52,6 +52,17 @@ const result = lintConfig(nginxConfText, { flavor: 'nginx', version: '1.22.0' })
 
 A static health check — **not a replacement for `nginx -t`**: it does not load upper-level configs, does not expand `include` contents, and does not know which modules were compiled in. The version is supplied by the caller for deprecation/compatibility checks.
 
+## Contributing
+
+Everyone is welcome to contribute — new rules, parser edge cases, docs, translations, anything that makes the engine better.
+
+Two ways to contribute:
+
+- **Code**: open a PR against `main`. Keep the modules zero-dependency and DOM-free, and run `node scripts/test-nginx-lint.mjs` (180 assertions) before submitting.
+- **False positives / missed detections (错报 / 漏报)**: open an issue with the config snippet, the rule code that fired (or the one that should have fired), and what you expected. One rule per issue, please.
+
+Maintenance commitment: **every reported false positive or missed detection gets reviewed within 7 working days — either the rule is fixed, or the behavior is explained.** PRs are merged in the same window.
+
 ## License
 
 **Revenue-threshold license** (see [LICENSE](./LICENSE)): free commercial use — including embedding in products — for individuals and companies with annual revenue **below USD 10 million**; above the threshold, or for any use beyond the granted scope, prior **written permission** from the copyright holder (爱运维 / iyunwei.com) is required.
